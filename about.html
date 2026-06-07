@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Kanit',sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+color:white;
+}
+
+/* Video Background */
+video{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.45);
+z-index:-1;
+}
+
+/* Main Card */
+.card{
+width:90%;
+max-width:650px;
+
+max-height:85vh;
+overflow-y:auto;
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(15px);
+-webkit-backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,0.15);
+
+border-radius:25px;
+
+padding:30px;
+
+text-align:center;
+
+box-shadow:
+0 0 25px rgba(138,43,226,.25),
+0 0 50px rgba(0,191,255,.15),
+0 8px 32px rgba(0,0,0,.4);
+
+animation:fadeUp .8s ease;
+}
+
+/* Scrollbar */
+.card::-webkit-scrollbar{
+width:6px;
+}
+
+.card::-webkit-scrollbar-track{
+background:transparent;
+}
+
+.card::-webkit-scrollbar-thumb{
+background:rgba(255,255,255,.5);
+border-radius:20px;
+}
+
+.card::-webkit-scrollbar-thumb:hover{
+background:rgba(255,255,255,.8);
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.profile{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+
+border:3px solid rgba(255,255,255,.6);
+
+box-shadow:
+0 0 20px #8a2be2,
+0 0 40px #00bfff;
+
+margin-bottom:15px;
+}
+
+.name{
+font-size:30px;
+font-weight:600;
+}
+
+.subtitle{
+opacity:.8;
+margin-bottom:10px;
+}
+
+.info{
+text-align:left;
+line-height:1.9;
+margin-top:20px;
+}
+
+.btns{
+margin-top:20px;
+}
+
+button{
+padding:10px 16px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+margin:5px;
+
+background:rgba(255,255,255,.15);
+color:white;
+
+backdrop-filter:blur(10px);
+
+transition:.3s;
+}
+
+button:hover{
+transform:translateY(-3px);
+background:rgba(255,255,255,.25);
+}
+
+button:active{
+transform:scale(.96);
+}
+
+.home{
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop playsinline>
+<source src="mahiru.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="card">
+
+<img src="7de5dxk37ifb1.jpg" class="profile">
+
+<div class="name">Beach</div>
+
+<div class="subtitle">
+INFJ ✨ • 17 Years Old • Thailand 🇹🇭
+</div>
+
+<p style="opacity:.8;">
+🎧 Music • 🎮 Gaming • 💻 Coding
+</p>
+
+<div class="info" id="content">
+
+<b>👋 สวัสดีครับ</b><br><br>
+
+ผมชื่อ สรรพสิริ กนกสุวรรณกุล<br>
+ชื่อเล่น : บีช (Beach)<br>
+อายุ : 17 ปี (กำลังจะ 18 แล้ว)<br>
+สถานะ : มีแฟนแล้ว ❤️✨<br><br>
+
+<b>🎧 งานอดิเรก</b><br>
+
+• ฟังเพลง<br>
+• เล่นเกม<br>
+• นอน<br>
+• ดูอนิเมะ<br>
+• ฝึกเขียนโปรแกรม<br><br>
+
+<b>💭 เกี่ยวกับผม</b><br>
+
+เป็นคนค่อนข้างเงียบในช่วงแรก
+แต่ถ้าสนิทแล้วคุยได้เรื่อย ๆ 😆
+
+<br><br>
+
+ผมชอบเรียนรู้สิ่งใหม่ ๆ
+โดยเฉพาะด้านเทคโนโลยี เกม และการทำเว็บไซต์
+
+</div>
+
+<div class="btns">
+
+<button onclick="thai()">🇹🇭 ไทย</button>
+
+<button onclick="eng()">🇺🇸 English</button>
+
+<a href="index.html" class="home">
+<button>🏠 Home</button>
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+function thai(){
+
+document.getElementById("content").innerHTML=`
+
+<b>👋 สวัสดีครับ</b><br><br>
+
+ผมชื่อ สรรพสิริ กนกสุวรรณกุล<br>
+ชื่อเล่น : บีช (Beach)<br>
+อายุ : 17 ปี (กำลังจะ 18 แล้ว)<br>
+สถานะ : มีแฟนแล้ว ❤️✨<br><br>
+
+<b>🎧 งานอดิเรก</b><br>
+
+• ฟังเพลง<br>
+• เล่นเกม<br>
+• นอน<br>
+• ดูอนิเมะ<br>
+• ฝึกเขียนโปรแกรม<br><br>
+
+<b>💭 เกี่ยวกับผม</b><br>
+
+เป็นคนค่อนข้างเงียบในช่วงแรก
+แต่ถ้าสนิทแล้วคุยได้เรื่อย ๆ 😆
+
+<br><br>
+
+ผมชอบเรียนรู้สิ่งใหม่ ๆ
+โดยเฉพาะด้านเทคโนโลยี เกม และการทำเว็บไซต์
+
+`;
+
+}
+
+function eng(){
+
+document.getElementById("content").innerHTML=`
+
+<b>👋 Hello</b><br><br>
+
+My name is Sanpasiri Kanoksuwannakul<br>
+Nickname : Beach<br>
+Age : 17 (Almost 18)<br>
+Status : In a Relationship ❤️✨<br><br>
+
+<b>🎧 Hobbies</b><br>
+
+• Listening to Music<br>
+• Playing Games<br>
+• Sleeping<br>
+• Watching Anime<br>
+• Practicing Coding<br><br>
+
+<b>💭 About Me</b><br>
+
+I may seem quiet at first,
+but once we get to know each other,
+I can be pretty talkative 😆
+
+<br><br>
+
+I enjoy learning new things,
+especially technology, gaming and web development.
+
+`;
+
+}
+
+</script>
+
+</body>
+</html>
